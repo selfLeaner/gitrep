@@ -7,4 +7,26 @@ h1{
     font-weight: bold;
     color: brown;
     font-style: italic;
+    margin: 0;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sections{
+    display: flex;
+}
+.sections>div{
+    width: 34%;
+    height: 1000px;
+    margin-top: 20px;
+    padding: 20px;
+    font-size: 40px;
+    font-weight: 500;
+}
+.js{
+    color: white;
+    background-color: hsl(60, 53%, 54%);
 }
