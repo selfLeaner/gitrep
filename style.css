@@ -30,3 +30,11 @@ h1{
     color: white;
     background-color: hsl(60, 53%, 54%);
 }
+.git{
+    color: white;
+    background-color: brown;
+}
+.react{
+    color: white;
+    background-color: green;
+}
